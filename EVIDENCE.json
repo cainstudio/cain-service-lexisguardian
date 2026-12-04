@@ -1,0 +1,20 @@
+{
+ "schema": "cain42.product.evidence.v1",
+ "repository": "cain-service-lexisguardian",
+ "component": "lexisguardian",
+ "description": "LexisGuardian: contract and obligation guard",
+ "recorded_at": "2026-12-04T12:18:47.609882Z",
+ "command": "python3 -m pytest -q cain-microservices/lexisguardian",
+ "exit_code": 0,
+ "python": "3.14.4",
+ "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+ "summary": "============================== 5 passed in 2.32s ===============================",
+ "evidence_sha256": "bd5b2585cf7cfa679bd2fecd99e5cf820420599844aa00bbeb30467cb3d77037",
+ "source_withheld": true,
+ "limits": [
+  "Test transcript, not a production assessment.",
+  "Engine source withheld under the IP rule.",
+  "No external attestation.",
+  "Constructed tests; not customer data."
+ ]
+}
